@@ -1,6 +1,15 @@
 // topdeck.js
 const topDecks = [
   {
+    "deck_id": "20261130-1",
+    "L_name": "光輝(μ兵裝)",
+    "Format": "7.5.2",
+    "Description": "20261130 玩具e哥花蓮和平店 碧藍戰卡CE 君主特殊賽 10人(7.5.2) 冠軍 光輝(μ兵裝) 心皓",
+    "Level": "常規賽",
+    "Players": 10,
+    "Champion": 1
+  },
+  {
     "deck_id": "20261125-1",
     "L_name": "聖女貞德",
     "Format": "7.5.2",
